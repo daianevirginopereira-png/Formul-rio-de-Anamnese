@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Alex+Brush&family=Great+Vibes&family=Allura&family=Monsieur+La+Doulaise&family=Pinyon+Script&family=Parisienne&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-cursive: "Great Vibes", "Allura", "Alex Brush", "Monsieur La Doulaise", "Pinyon Script", cursive;
+  
+  /* Custom Branding Colors based on the new visual identity: Geronilda Terapeuta */
+  --color-therapist-bg: #f4f7f6; /* Very soft fresh sage-white */
+  --color-therapist-card: #ffffff;
+  --color-therapist-text: #1a302c; /* Beautiful deep slate-sage */
+  --color-therapist-title: #223a36; 
+  --color-therapist-accent: #5fa092; /* Sage Green */
+  --color-therapist-accent-secondary: #9f8ebf; /* Lavender */
+  --color-therapist-border: #d0e3e0; /* Light sage-sky */
+  --color-therapist-input-border: #d0e3e0;
+  --color-therapist-primary: #5fa092;
+  --color-therapist-secondary: #9f8ebf;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-therapist-bg text-therapist-text antialiased;
+  }
+}
